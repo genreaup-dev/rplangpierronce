@@ -1,0 +1,20 @@
+name: RPLang
+version: 1.0.0
+main: com.poteau.rplang.RPLang
+api-version: '1.21'      # ADAPTE à ta version (ex: '1.20', '1.19')
+author: Tim
+description: Affiche le chat dans des polices de langues custom pour le RP.
+
+commands:
+  lang:
+    description: Choisir la langue dans laquelle on s'exprime
+    usage: /lang <langue>
+
+permissions:
+  rplang.speak.*:
+    description: Autorise à parler toutes les langues
+    default: op
+    children:
+      rplang.speak.elfique: true
+      rplang.speak.nain: true
+      rplang.speak.orc: true

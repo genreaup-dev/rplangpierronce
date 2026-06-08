@@ -1,0 +1,13 @@
+# Langue parlée par défaut (aucune police = texte normal lisible par tous)
+default-language: commun
+
+# Chaque langue pointe vers une police de TON resource pack.
+# Format de "font" : "namespace:nom"  ->  fichier assets/<namespace>/font/<nom>.json
+# Ces clés doivent correspondre EXACTEMENT aux providers de ton resource pack.
+languages:
+  elfique:
+    font: "rpglang:elfique"
+  nain:
+    font: "rpglang:nain"
+  orc:
+    font: "rpglang:orc"
